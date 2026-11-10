@@ -4,6 +4,14 @@ Notable changes to TvIt, newest first. The format follows [Keep a Changelog](htt
 
 ## [Unreleased]
 
+### Added
+
+- Sportitalia (60). SuperGuidaTV currently has no schedule for it, so its guide is empty.
+
+### Changed
+
+- La7d is now La7 Cinema (29), as the channel was renamed: its stream comes from the official La7 Play page. That stream is encrypted (Apple FairPlay), so it plays in Safari but not in most IPTV players. In players that matched the guide by hand, map La7 Cinema again (its id is now `la7-cinema`).
+
 ## [2026.10.25] - 2026-10-25
 
 ### Added

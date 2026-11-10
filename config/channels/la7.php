@@ -14,10 +14,10 @@ return [
         "dvbNum"     => 7
     ],
     [
-        "id"         => "la7d",
+        // Formerly La7d
+        "id"         => "la7-cinema",
         "code"       => "LA7D",
-        "name"       => "La7d",
-        // Listed as "La7 Cinema" on SuperGuidaTV
+        "name"       => "La7 Cinema",
         "tvgLogo"    => "254",
         "tvgName"    => "",
         "tvgId"      => "",

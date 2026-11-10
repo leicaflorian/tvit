@@ -20,6 +20,7 @@ class ChannelGroupSeeder extends Seeder {
       ["title" => "Pro Tv", "scrapper" => "ProTv"],
       ["title" => "Antena", "scrapper" => "Antena"],
       ["title" => "La7", "scrapper" => "SuperGuidaTv"],
+      ["title" => "Sportitalia", "scrapper" => "SuperGuidaTv"],
       ["title" => "Pluto Tv", "scrapper" => "PlutoTv"],
       ["title" => "Regionali", "scrapper" => ""],
     ];

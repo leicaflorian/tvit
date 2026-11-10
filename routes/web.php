@@ -107,6 +107,12 @@ Route::name("la7.")
     Route::get("/{channel}/stream.m3u8", [\App\Http\Controllers\La7Controller::class, "stream"]);
   });
 
+Route::name("sportitalia.")
+  ->prefix("sportitalia")
+  ->group(function () {
+    Route::get("/{channel}/stream.m3u8", [\App\Http\Controllers\SportitaliaController::class, "stream"]);
+  });
+
 Route::name("plutotv.")
   ->prefix("plutotv")
   ->group(function () {

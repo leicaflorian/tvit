@@ -8,6 +8,7 @@ enum ChannelGroup {
   const SKY = 'sky';
   const DISCOVERY = 'discovery';
   const LA_7 = 'la7';
+  const SPORTITALIA = 'sportitalia';
 
   const REGIONALI = 'regionali';
 }

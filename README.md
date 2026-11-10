@@ -16,7 +16,8 @@ M3U playlist of Italian TV channels with an XMLTV EPG (electronic program guide)
 |-----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Rai       | Rai 1, Rai 2, Rai 3, Rai 4, Rai 5, Rai Movie, Rai Premium, Rai Gulp, Rai Yoyo, Rai News 24, Rai Storia, Italiana, Rai Sport                                      |
 | Mediaset  | Rete 4, Canale 5, Italia 1, Italia 2, Mediaset 20, La 5, Iris, Focus, Mediaset Extra, Top Crime, Boing, Cartoonito, Tgcom 24, Cine34, Twenty Seven, Radio 101, Radio 105 |
-| La7       | La7, La7d                                                                                                                                                        |
+| La7       | La7, La7 Cinema                                                                                                                                                  |
+| Sportitalia | Sportitalia                                                                                                                                                    |
 | Sky       | TV8, Cielo                                                                                                                                                       |
 | Discovery | Nove, DMAX, Real Time, Warner TV, Giallo, K2, Frisbee                                                                                                            |
 | Regional  | Tele Norba                                                                                                                                                       |
@@ -39,6 +40,11 @@ Add `?logoVersion=light` to the M3U link to get the light version of the channel
 > [!NOTE]
 > The **Rai** channels can only be watched from Italy: from abroad their stream answers HTTP 451 (`geo_blocked`) and
 > the player shows nothing. Use a VPN located in Italy. All the other channels can be watched from any country.
+
+> [!NOTE]
+> **La7 Cinema** (formerly La7d) is read from the official [La7 Play page](https://www.la7play.it/dirette/la7-cinema),
+> whose stream is encrypted with Apple FairPlay: it plays in Safari, but most IPTV players (VLC, Kodi, …) can't
+> decode it.
 
 ## EPG
 

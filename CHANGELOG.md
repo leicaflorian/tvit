@@ -7,7 +7,7 @@ Notable changes to TvIt, newest first. The format follows [Keep a Changelog](htt
 ### Added
 
 - Sportitalia (60). SuperGuidaTV currently has no schedule for it, so its guide is empty.
-- Sportitalia Solocalcio (160), from the official Sportitalia stream. It is an internet/HbbTV channel with no DTT number and no guide.
+- Sportitalia Solocalcio (60, listed next to Sportitalia), from the official Sportitalia stream. It is an internet/HbbTV channel with no DTT number of its own and no guide.
 
 ### Changed
 
@@ -16,7 +16,7 @@ Notable changes to TvIt, newest first. The format follows [Keep a Changelog](htt
 
 ### Fixed
 
-- Antena 1 plays again, from a new antenaplay.ro stream in 1080p: the old one answered 403.
+- Antena 1 plays again, from a new antenaplay.ro stream in 1080p: the old one answered 403. It also plays on the site now: TvIt rewrites its playlist so the browser loads the video from the host that allows it, and the site's pages no longer send a `Referer` to the stream hosts, which Antena's CDN refused.
 
 ## [2026.10.25] - 2026-10-25
 

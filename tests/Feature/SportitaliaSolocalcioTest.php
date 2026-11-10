@@ -29,7 +29,7 @@ class SportitaliaSolocalcioTest extends TestCase {
     $this->assertNotNull($channel);
     $this->assertSame("Sportitalia Solocalcio", $channel->name);
     $this->assertSame("sportitalia", $channel->group);
-    $this->assertSame(160, (int)$channel->dtt_num);
+    $this->assertSame(60, (int)$channel->dtt_num);
     $this->assertSame("0", (string)$channel->tvg_code);
     $this->assertStringContainsString("/channels/54/logo", $channel->logo_url_color);
   }

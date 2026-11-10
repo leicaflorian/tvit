@@ -64,7 +64,7 @@ class ExtraChannelsSeeder extends Seeder {
         'group_id'       => ChannelGroup::where("slug", "antena")->first()->id,
       ],
       [
-        // Not on SuperGuidaTV (an internet/HbbTV channel, with no DTT number): no guide, Sportitalia's logo
+        // Not on SuperGuidaTV (an internet/HbbTV channel, with no DTT number of its own, listed under Sportitalia): no guide, Sportitalia's logo
         'name'           => "Sportitalia Solocalcio",
         'tvg_slug'       => "sportitalia-solocalcio",
         'tvg_name'       => "Sportitalia Solocalcio",
@@ -72,7 +72,7 @@ class ExtraChannelsSeeder extends Seeder {
         'iptv_code'      => "sportitalia-solocalcio",
         'logo_url_color' => "https://api.superguidatv.it/v1/channels/54/logo?width=120&theme=dark",
         'logo_url_light' => "https://api.superguidatv.it/v1/channels/54/logo?width=120&theme=light",
-        'dtt_num'        => 160,
+        'dtt_num'        => 60,
         'group'          => "sportitalia",
         'group_id'       => ChannelGroup::where("slug", "sportitalia")->first()->id,
       ],

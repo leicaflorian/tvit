@@ -4,6 +4,8 @@ Notable changes to TvIt, newest first. The format follows [Keep a Changelog](htt
 
 ## [Unreleased]
 
+## [2026.11.10] - 2026-11-10
+
 ### Added
 
 - Sportitalia (60). SuperGuidaTV currently has no schedule for it, so its guide is empty.
@@ -137,7 +139,8 @@ Notable changes to TvIt, newest first. The format follows [Keep a Changelog](htt
 
 - Rai channels for the Italy region, Mediaset and DMAX EPG links, tvg ids and names, timezone bugs.
 
-[Unreleased]: https://github.com/leicaflorian/tvit/compare/2026.10.25...HEAD
+[Unreleased]: https://github.com/leicaflorian/tvit/compare/2026.11.10...HEAD
+[2026.11.10]: https://github.com/leicaflorian/tvit/releases/tag/2026.11.10
 [2026.10.25]: https://github.com/leicaflorian/tvit/releases/tag/2026.10.25
 [2026.10.18.1]: https://github.com/leicaflorian/tvit/releases/tag/2026.10.18.1
 [2026.10.18]: https://github.com/leicaflorian/tvit/releases/tag/2026.10.18

@@ -14,6 +14,8 @@ export interface Channel {
   m3u8_ink: string;
   raw_guide_link: string;
   geo_blocked: boolean;
+  // plain-http stream: IPTV players play it, browsers may block it in the site
+  iptv_only: boolean;
   now_on_air: Program | null;
   next_on_air: Program | null;
   programs: Program[];

@@ -48,6 +48,10 @@ class ScrapChannelsContent implements ShouldQueue {
       $channels = Channel::all();
     }
     
+    // SuperGuidaTV channels without an id have no page to read: their job would only fail every night
+    $channels = $channels->reject(fn(Channel $channel) => ($channel->channelGroup?->scrapper ?: "SuperGuidaTv") === "SuperGuidaTv"
+      && empty($channel->tvg_code))->values();
+    
     Log::info("Starting to scrap " . $channels->count() . " channels");
     
     foreach ($channels as $key => $channel) {

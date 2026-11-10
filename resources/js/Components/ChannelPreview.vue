@@ -9,6 +9,7 @@
         <span>{{ channel.name }}</span>
         <span class="dtt-num" v-if="channel.dtt_num">CH {{ channel.dtt_num }}</span>
         <GeoBadge v-if="channel.geo_blocked"/>
+        <IptvOnlyBadge v-if="channel.iptv_only"/>
       </div>
 
       <template v-if="program">
@@ -64,11 +65,12 @@ import ChannelProgress from './ChannelProgress.vue'
 import ProgramsOffCanvas from './ProgramsOffCanvas.vue'
 import NowPlayingBars from './NowPlayingBars.vue'
 import GeoBadge from './GeoBadge.vue'
+import IptvOnlyBadge from './IptvOnlyBadge.vue'
 import { formatTime, toUtcDate, useNow } from '../composables/dates'
 
 export default defineComponent({
   name: 'ChannelPreview',
-  components: { ProgramsOffCanvas, ChannelProgress, NowPlayingBars, GeoBadge },
+  components: { ProgramsOffCanvas, ChannelProgress, NowPlayingBars, GeoBadge, IptvOnlyBadge },
   setup () {
     const channelsStore = useChannelsStore()
     const now = useNow()

@@ -34,6 +34,7 @@
           <div class="channel-cell" :title="channel.name">
             <img :src="channel.logo_url_color" :alt="channel.name" loading="lazy">
             <span class="dtt-num" v-if="channel.dtt_num">{{ channel.dtt_num }}</span>
+            <IptvOnlyBadge v-if="channel.iptv_only" icon-only class="iptv-only"/>
           </div>
 
           <div class="programs-track">
@@ -89,6 +90,7 @@ import { Channel } from '../../@types/Channel'
 import { Program } from '../../@types/Program'
 import { formatTime, toUtcDate, useNow } from '../../composables/dates'
 import { useChannelsStore } from '../../store/channels'
+import IptvOnlyBadge from '../../Components/IptvOnlyBadge.vue'
 
 const props = defineProps({
   channels: Array as PropType<Channel[]>,
@@ -390,6 +392,14 @@ watchProp(() => props.day, () => nextTick(() => scrollToNow()))
     font-weight: 700;
     line-height: 16px;
     text-align: center;
+  }
+
+  // opposite corner to the channel number
+  .iptv-only {
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    padding: .05rem .25rem;
   }
 }
 

@@ -50,12 +50,24 @@ class Channel extends Model {
    *
    * @var array
    */
-  protected $appends = ['m3u8_link', 'raw_guide_link', 'now_on_air', 'next_on_air', 'geo_blocked'];
+  protected $appends = ['m3u8_link', 'raw_guide_link', 'now_on_air', 'next_on_air', 'geo_blocked', 'iptv_only'];
   
   /**
    * Groups whose streams are only reachable from an Italian connection.
    */
   public const GEO_BLOCKED_GROUPS = ['rai'];
+  
+  /**
+   * Channels (by tvg_slug) whose stream is served over plain http: IPTV players play it, but browsers
+   * block it in the https site (mixed content). The site marks them and still tries to play them.
+   */
+  public const IPTV_ONLY = ['la7-cinema', 'protv'];
+  
+  protected function iptvOnly(): Attribute {
+    return Attribute::make(
+      get: fn($value) => in_array($this->tvg_slug, self::IPTV_ONLY),
+    );
+  }
   
   
   protected function m3u8Link(): Attribute {

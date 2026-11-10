@@ -29,7 +29,7 @@ class AntenaController extends Controller {
 
   public function stream($channel) {
     $links = [
-      "antena1"       => "https://live4dai.antenaplay.ro/live2_sdi14/live2_sdi14_600k.m3u8",
+      "antena1"       => "https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8",
       "comedy-play"   => "https://stream1.antenaplay.ro/live/ComedyPlay/playlist.m3u8",
       "antena-monden" => "https://stream1.antenaplay.ro/live/AntenaMonden/playlist.m3u8",
     ];

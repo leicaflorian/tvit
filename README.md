@@ -17,7 +17,7 @@ M3U playlist of Italian TV channels with an XMLTV EPG (electronic program guide)
 | Rai       | Rai 1, Rai 2, Rai 3, Rai 4, Rai 5, Rai Movie, Rai Premium, Rai Gulp, Rai Yoyo, Rai News 24, Rai Storia, Italiana, Rai Sport                                      |
 | Mediaset  | Rete 4, Canale 5, Italia 1, Italia 2, Mediaset 20, La 5, Iris, Focus, Mediaset Extra, Top Crime, Boing, Cartoonito, Tgcom 24, Cine34, Twenty Seven, Radio 101, Radio 105 |
 | La7       | La7, La7 Cinema                                                                                                                                                  |
-| Sportitalia | Sportitalia                                                                                                                                                    |
+| Sportitalia | Sportitalia, Sportitalia Solocalcio                                                                                                                            |
 | Sky       | TV8, Cielo                                                                                                                                                       |
 | Discovery | Nove, DMAX, Real Time, Warner TV, Giallo, K2, Frisbee                                                                                                            |
 | Regional  | Tele Norba                                                                                                                                                       |
@@ -42,9 +42,9 @@ Add `?logoVersion=light` to the M3U link to get the light version of the channel
 > the player shows nothing. Use a VPN located in Italy. All the other channels can be watched from any country.
 
 > [!NOTE]
-> **La7 Cinema** (formerly La7d) is read from the official [La7 Play page](https://www.la7play.it/dirette/la7-cinema),
-> whose stream is encrypted with Apple FairPlay: it plays in Safari, but most IPTV players (VLC, Kodi, …) can't
-> decode it.
+> **La7 Cinema** (formerly La7d) comes from a third-party restream, as La7's official streams are DRM-protected. Its
+> stream, like **Pro TV**'s, is served over plain http: it plays in IPTV players, but browsers may block it on the
+> site, which marks these channels *Solo IPTV*.
 
 ## EPG
 
@@ -141,9 +141,14 @@ What changed, and when, is in [CHANGELOG.md](CHANGELOG.md).
 
 ## Disclaimer
 
-TvIt doesn't host or retransmit any content: the playlist links to the streams the broadcasters publish on their own
-websites, and the rights to the channels and their programs belong to the broadcasters. The program guide comes from
-SuperGuidaTV. If you own one of these channels and want it removed, open an issue.
+TvIt is a personal, non-profit project. It doesn't host, record or decrypt any content and doesn't circumvent any DRM:
+the playlist only points to streams that are already freely available online. Where possible these are the streams
+the broadcasters publish on their own websites; in some cases (for example La7 and La7 Cinema, whose official streams
+are DRM-protected) they are restreams published online by third parties, which TvIt doesn't control.
+
+The rights to the channels and their programs belong to their owners. The program guide comes from SuperGuidaTV.
+If you own one of these channels, or the rights to its content, and want it removed, [open an
+issue](https://github.com/leicaflorian/tvit/issues): it will be removed promptly.
 
 ## License
 

@@ -7,10 +7,16 @@ Notable changes to TvIt, newest first. The format follows [Keep a Changelog](htt
 ### Added
 
 - Sportitalia (60). SuperGuidaTV currently has no schedule for it, so its guide is empty.
+- Sportitalia Solocalcio (160), from the official Sportitalia stream. It is an internet/HbbTV channel with no DTT number and no guide.
 
 ### Changed
 
-- La7d is now La7 Cinema (29), as the channel was renamed: its stream comes from the official La7 Play page. That stream is encrypted (Apple FairPlay), so it plays in Safari but not in most IPTV players. In players that matched the guide by hand, map La7 Cinema again (its id is now `la7-cinema`).
+- La7d is now La7 Cinema (29), as the channel was renamed. Its stream is a third-party restream over plain http: it plays in IPTV players, while on the site, where browsers may block it, the channel is marked *Solo IPTV*, like Pro TV, whose stream is also plain http. In players that matched the guide by hand, map La7 Cinema again (its id is now `la7-cinema`).
+- The README disclaimer says where the streams come from (official streams where possible, third-party restreams in some cases) and how to ask for a channel to be removed.
+
+### Fixed
+
+- Antena 1 plays again, from a new antenaplay.ro stream in 1080p: the old one answered 403.
 
 ## [2026.10.25] - 2026-10-25
 
